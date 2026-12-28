@@ -18,4 +18,4 @@ which is linear transformation $\mathbb{R}^3\to\mathbb{R}^3$ equivalent to an af
 A_j=\begin{bmatrix} a & b \\ c & d  \end{bmatrix}+\begin{bmatrix} e \\ f\end{bmatrix}
 ```
 I've found that fixing $k=2$ you get some really exciting fractals, but my works of course for $k>2$. One big issue I ran into was the fractals being very streaky / smeary so it's hard to see their details when I realized that the random matrices could be nearly singular if you get unlucky. The way I fixed this in this repository is by normalizing the generated matrices by their operator norm, but also by imposing restraints on their condition number $\kappa$. For well-chosen constraints on condition number ($\kappa\approx 4$ for $k=2$), it's guaranteed that all fractals you generate will look nice. I would imagine for $k>2$ you need to relax your choice of $\kappa$ lest the maps appear too diffuse within a reasonable amount of iterations.
-![Fractal Example](images/affine_fractal.png)
+<img src="images/affine_fractal.png" alt="Fractal Example" width="300">
