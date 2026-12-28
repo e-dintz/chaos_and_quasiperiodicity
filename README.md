@@ -28,4 +28,8 @@ Yes so everyone loves Lorenz system but this Dadras system is also something spe
 \begin{aligned} \frac{dx}{dt} &= y - ax + b \cdot yz \\ \frac{dy}{dt} &= cy - xz + z \\ \frac{dz}{dt} &= d \cdot xy - ez \end{aligned}
 ```
 The particular code I've uploaded randomly chooses initial conditions in a reasonable (user-tunable) 3-cell that are $\varepsilon$-far from each other and produces an animation of their trajectory over time.
+<p align="center">
+  <img src="images/dadras.png" alt="Fractal Example" width="400">
+</p>
+
 
