@@ -22,3 +22,4 @@ I've found that fixing $k=2$ you get some really exciting fractals, but my works
   <img src="images/affine_fractal.png" alt="Fractal Example" width="450">
 </p>
 
+more descriptions tbd when I have time
