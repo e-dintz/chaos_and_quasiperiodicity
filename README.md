@@ -56,4 +56,13 @@ The script chooses random initial positions within a user-specified 2-cell. Belo
   <img src="images/three_body.png" alt="Fractal Example" width="400">
 </p>
 
-updates w/ the other systems tbd
+### Rössler system
+Since this is a very canonical system, I wanted to do something a little creative with it. Here are the equations:
+```math
+\begin{aligned} 
+\frac{dx}{dt}&=-y -z \\
+\frac{dy}{dt}&=x + ay\\
+\frac{dz}{dt}&=b + z(x-c)
+\end{aligned}
+```
+On some of these strange attractors (I think in dissipative systems), you will have one positive Lyapunov exponent and one negative Lyapunov exponent. For this attractor, the sensitivity on initial conditions will stretch trajectories away from each other but since it's a zero volume set and trajectories remain bounded (dissipative) the trajectories are folded back onto the attractor. The way I visualized this is by choosing a circle of initial conditions on the attractor with a tunable radius, colored by distance from the origin. As time evolves, the points are stretched and folded. I used this cool [Stack exchange example]([https://example.com](https://stackoverflow.com/questions/28567166/uniformly-distribute-x-points-inside-a-circle)) of how to equally space initial conditions within a circle similar to how sunflower seeds are positioned.
