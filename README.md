@@ -32,4 +32,7 @@ The particular code I've uploaded randomly chooses initial conditions in a reaso
   <img src="images/dadras.png" alt="Fractal Example" width="400">
 </p>
 
+### Three-body system
+I am not a physicist, I am a mathematician by training and I (kinda) believe in our finite-element methods and don't really care about real life stuff sometimes. So when I was coding this system up, I did not use a symplectic (Hamiltonian) integrator. Yes I know about artificial energy drift, I do plenty of MD simulations and they have their wonderful pressure and temperature rescaling which I understand is important. But this is math world so I coded the three body system in two dimensions with twelve state variables, simply integrating with `scipy.integrate`'s `odeint`. The code also has a few inbuilt methods to scrap results with collisions (divide by zero) or ejections if you didn't want to look at three planets zooming away from each other for eternity. These are super nice and animate surprisingly quickly.
+
 
