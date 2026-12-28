@@ -46,7 +46,7 @@ For the system, I first wrote these $\vec{x}$ position vectors in $\mathbb{R}^2$
 Then since everything is done in second order derivatives, the important equations are these (last six equations):
 ```math
 \begin{aligned} 
-\frac{d\vec{v}_1}{dt}&=-\frac{\vec{x}_1-\vec{x}_2}{1}-\frac{\vec{x}_1-\vec{x}_3}{1}_2^3}\\
+\frac{d\vec{v}_1}{dt}&=\\
 \frac{d\vec{v}_2}{dt}&=\vec{v}_2\\
 \frac{d\vec{v}_3}{dt}&=\vec{v}_3\\
 \end{aligned}
