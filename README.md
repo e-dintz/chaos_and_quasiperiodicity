@@ -56,3 +56,4 @@ The script chooses random initial positions within a user-specified 2-cell. Belo
   <img src="images/three_body.png" alt="Fractal Example" width="400">
 </p>
 
+updates w/ the other systems tbd
