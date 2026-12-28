@@ -51,7 +51,7 @@ Then since everything is done in second order derivatives, the important equatio
 \frac{d\vec{v}_3}{dt}&=-\frac{\vec{x}_3-\vec{x}_1}{\|\vec{x}_3-\vec{x}_1\|_2^3}-\frac{\vec{x}_3-\vec{x}_2}{\|\vec{x}_3-\vec{x}_2\|_2^3}\\
 \end{aligned}
 ```
-
+The script chooses random initial positions within a user-specified 2-cell. Below is an example snapshot from one of the animations:
 <p align="center">
   <img src="images/three_body.png" alt="Fractal Example" width="400">
 </p>
