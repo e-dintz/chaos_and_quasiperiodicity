@@ -69,3 +69,20 @@ On some of these strange attractors (I think in dissipative systems), you will h
 <p align="center">
   <img src="images/roessler.png" alt="Fractal Example" width="400">
 </p>
+
+### Coupled oscillators on a torus
+You can get a really expressive dynamical systems with just two dimensions if your domain is a torus (Strogatz, 2024). The fun example is the system of coupled harmonic oscillators,
+```math
+\begin{aligned} 
+\frac{d\theta_1}{dt}&=\omega_1+K_1\sin\left(\theta_2-\theta_1\right)\\
+\frac{d\theta_2}{dt}&=\omega_2+K_2\sin\left(\theta_1-\theta_2\right)\\
+\end{aligned}
+```
+I liked this project a lot because I wanted to visualize the trajectories on a torus imbedded in three dimensions, not just the $(\theta_1,\theta_2)$ space. To create the skeleton of the torus, I had to write a bunch of fun auxiliary functions to make the rings customizable. The first of these is `generate_tangent_circle` which makes circles of a certain radius centered at a distance $r$ and tangent to the $x$-$y$ plane a pointing towards the origin. There was probably a better way to do this, but I did it all with linear algebra. The two functions `generate_theta1_lines` and `generate_theta2_lines` use this function and similar constructions within a wrapper `generate_torus_lines` to generate the entire torus with just the parameters $r_1,r_2$ (and the number of lines to generate, sampling rate, etc.). The script solves the system and plots it on the surface of the torus with some advanced z-leveling specifications that AI tools helped me with. Users can specify additional parameters to control how fast the oscillators reach convergence and stuff.
+<p align="center">
+  <img src="images/coupled_oscillators.png" alt="Fractal Example" width="400">
+</p>
+
+## References
+
+* Strogatz, S. H. (2024). *Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering* (3rd ed.). CRC Press.
