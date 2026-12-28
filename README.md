@@ -6,6 +6,8 @@ As I've been studying dynamical systems, I have really enjoyed learning about hi
 
 This repo is basically the collection of these .py files pertaining to a bunch of different systems. I will populate this readme with descriptions about what each one does so you can decide which scripts to use.
 
+*How did I write this code in the era of vibecoding?* I still really like coding things myself, so for all of these systems I would always write a draft code with a bunch of chunks where I write up the system, play around with fields of view, colors, math, integration steps / speed, etc. Once I am satisfied, I prompted AI tools to synthesize all my coding chunks into one function that users can run, which I edited, tested, and uploaded here. 
+
 ### Affine fractals
 One of the coolest chaos games involves taking $k$ randomized linear or affine maps, choosing one at random to apply to some initial point $x_0$ to obtain $x_1=A_jx_0$ for some natural number choice of $j\leq k$, and repeating. These $A_j$ are defined as
 ```math
@@ -16,3 +18,4 @@ which is linear transformation $\mathbb{R}^3\to\mathbb{R}^3$ equivalent to an af
 A_j=\begin{bmatrix} a & b \\ c & d  \end{bmatrix}+\begin{bmatrix} e \\ f\end{bmatrix}
 ```
 I've found that fixing $k=2$ you get some really exciting fractals, but my works of course for $k>2$. One big issue I ran into was the fractals being very streaky / smeary so it's hard to see their details when I realized that the random matrices could be nearly singular if you get unlucky. The way I fixed this in this repository is by normalizing the generated matrices by their operator norm, but also by imposing restraints on their condition number $\kappa$. For well-chosen constraints on condition number ($\kappa\approx 4$ for $k=2$), it's guaranteed that all fractals you generate will look nice. I would imagine for $k>2$ you need to relax your choice of $\kappa$ lest the maps appear too diffuse within a reasonable amount of iterations.
+![Fractal Example](images/affine_fractal.png)
