@@ -27,7 +27,7 @@ Yes so everyone loves Lorenz system but this Dadras system is also something spe
 $$
 \begin{aligned}
 \frac{dx}{dt}&=y-ax+b\cdot yz\\
-\frac{dy}{dt}&=cy-xz+z
+\frac{dy}{dt}&=cy-xz+z\\
 \frac{dz}{dt}&=d\cdot xy-ez
 \end{aligned}
 $$
