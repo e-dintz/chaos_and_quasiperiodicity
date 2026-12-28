@@ -35,4 +35,24 @@ The particular code I've uploaded randomly chooses initial conditions in a reaso
 ### Three-body system
 I am not a physicist, I am a mathematician by training and I (kinda) believe in our finite-element methods and don't really care about real life stuff sometimes. So when I was coding this system up, I did not use a symplectic (Hamiltonian) integrator. Yes I know about artificial energy drift, I do plenty of MD simulations and they have their wonderful pressure and temperature rescaling which I understand is important. But this is math world so I coded the three body system in two dimensions with twelve state variables, simply integrating with `scipy.integrate`'s `odeint`. The code also has a few inbuilt methods to scrap results with collisions (divide by zero) or ejections if you didn't want to look at three planets zooming away from each other for eternity. These are super nice and animate surprisingly quickly.
 
+For the system, I first wrote these $\vec{x}$ position vectors in $\mathbb{R}^2$ (first six equations)
+```math
+\begin{aligned} 
+\frac{d\vec{x}_1}{dt}&=\vec{v}_1\\
+\frac{d\vec{x}_2}{dt}&=\vec{v}_2\\
+\frac{d\vec{x}_3}{dt}&=\vec{v}_3\\
+\end{aligned}
+```
+Then since everything is done in second order derivatives, the important equations are these (last six equations):
+```math
+\begin{aligned} 
+\frac{d\vec{v}_1}{dt}&=-\frac{\vec{x}_1-\vec{x}_2}{\|\vec{x}_1-\vec{x}_2}\}_2^3}-\frac{\vec{x}_1-\vec{x}_3}{\|\vec{x}_1-\vec{x}_3}\}_2^3}
+\frac{d\vec{v}_2}{dt}&=\vec{v}_2\\
+\frac{d\vec{v}_3}{dt}&=\vec{v}_3\\
+\end{aligned}
+```
+
+<p align="center">
+  <img src="images/three_body.png" alt="Fractal Example" width="400">
+</p>
 
