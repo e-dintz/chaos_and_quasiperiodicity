@@ -8,6 +8,8 @@ This repo is basically the collection of these .py files pertaining to a bunch o
 
 ### Affine fractals
 One of the coolest chaos games involves taking $k$ randomized linear or affine maps, choosing one at random to apply to some initial point $x_0$ to obtain $x_1=A_jx_0$ for some natural number choice of $j\leq k$, and repeating. These $A_j$ are defined as
-$$ A_j=\begin{bmatrix} a & b & e \\ c & d & f \\0& 0 & 1\end{bmatrix},$$
-which is linear transformation $\mathbb{R}^3\to\mathbb{A}^3$ equivalent to an affine transformation in the plane by
+```math
+\(A_j=\begin{bmatrix} a & b & e \\ c & d & f \\0& 0 & 1\end{bmatrix}\)
+```
+which is linear transformation $\mathbb{R}^3\to\mathbb{R}^3$ equivalent to an affine transformation in the plane by
 $$ A_j=\begin{bmatrix} a & b \\ c & d  \end{bmatrix}+\begin{bmatrix} e \\ f\end{bmatrix}$$
