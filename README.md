@@ -47,8 +47,8 @@ Then since everything is done in second order derivatives, the important equatio
 ```math
 \begin{aligned} 
 \frac{d\vec{v}_1}{dt}&=-\frac{\vec{x}_1-\vec{x}_2}{\|\vec{x}_1-\vec{x}_2\|_2^3}-\frac{\vec{x}_1-\vec{x}_3}{\|\vec{x}_1-\vec{x}_3\|_2^3}\\
-\frac{d\vec{v}_2}{dt}&=\vec{v}_2\\
-\frac{d\vec{v}_3}{dt}&=\vec{v}_3\\
+\frac{d\vec{v}_2}{dt}&=-\frac{\vec{x}_2-\vec{x}_1}{\|\vec{x}_2-\vec{x}_1\|_2^3}-\frac{\vec{x}_2-\vec{x}_3}{\|\vec{x}_2-\vec{x}_3\|_2^3}\\
+\frac{d\vec{v}_3}{dt}&=-\frac{\vec{x}_3-\vec{x}_1}{\|\vec{x}_3-\vec{x}_1\|_2^3}-\frac{\vec{x}_3-\vec{x}_2}{\|\vec{x}_3-\vec{x}_2\|_2^3}\\
 \end{aligned}
 ```
 
